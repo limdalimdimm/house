@@ -1,0 +1,392 @@
+{
+ "products": [
+  {
+   "name": "Cói Mơ",
+   "cat": "C",
+   "prices": [
+    350
+   ],
+   "flag": "soldout",
+   "dv": "Đan tay · quai da nâu · lót bèo vải hoa",
+   "de": "Hand-woven · brown leather handles · floral ruffle lining",
+   "nv": "Bèo nhún sọc hồng chấm hoa",
+   "ne": "Ruffle in pink stripes and tiny dots",
+   "img": "images/img-04.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Cói San",
+   "cat": "C",
+   "prices": [
+    350
+   ],
+   "flag": "soldout",
+   "dv": "Đan tay · quai da nâu · lót bèo vải hoa",
+   "de": "Hand-woven · brown leather handles · floral ruffle lining",
+   "nv": "Bèo nhún hoa nhí xanh và vàng",
+   "ne": "Ruffle in blue and yellow ditsy florals",
+   "img": "images/img-06.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Cói Thảo",
+   "cat": "C",
+   "prices": [
+    350
+   ],
+   "flag": "best",
+   "dv": "Đan tay · quai da nâu · lót bèo vải hoa",
+   "de": "Hand-woven · brown leather handles · floral ruffle lining",
+   "nv": "Bèo nhún hoa dây leo hồng nhí, lót kem",
+   "ne": "Ruffle in pink trellis florals, cream underlayer",
+   "img": "images/img-08.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Bow Bag",
+   "cat": "T",
+   "prices": [
+    280
+   ],
+   "flag": "best",
+   "dv": "Đáy 35cm · Cao đáy–miệng 20cm · Cao đáy–vai 35cm",
+   "de": "Base 35cm · Height base–opening 20cm · Height base–shoulder 35cm",
+   "nv": "Nơ buộc vai · đáy 35 · cao 20 cm",
+   "ne": "Shoulder bow · base 35 · height 20 cm",
+   "img": "images/img-10.jpg",
+   "extras": [],
+   "cols": [
+    [
+     "Xanh",
+     "Xanh",
+     "#8fb8de"
+    ],
+    [
+     "Nâu",
+     "Nâu",
+     "#8a5a44"
+    ],
+    [
+     "Hồng đậm",
+     "Hồng đậm",
+     "#d94f7d"
+    ],
+    [
+     "Hồng nhạt",
+     "Hồng nhạt",
+     "#f6c6d2"
+    ]
+   ],
+   "variant": null
+  },
+  {
+   "name": "Tote Bag (white)",
+   "cat": "T",
+   "prices": [
+    280
+   ],
+   "flag": "",
+   "dv": "Đáy 30cm · Cao 25cm · Miệng 37cm",
+   "de": "Base 30cm · Height 25cm · Opening 37cm",
+   "nv": "Chần bông trắng, nơ hồng · 30×25 cm",
+   "ne": "White quilted, pink bow · 30×25 cm",
+   "img": "images/img-11.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Tote Bag (dreamy pink)",
+   "cat": "T",
+   "prices": [
+    280
+   ],
+   "flag": "",
+   "dv": "Đáy 30cm · Cao 25cm · Miệng 37cm",
+   "de": "Base 30cm · Height 25cm · Opening 37cm",
+   "nv": "Chần bông lót hồng, nơ nâu · 30×25 cm",
+   "ne": "Quilted, pink lining, brown bow · 30×25 cm",
+   "img": "images/img-12.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Blueberry Pouch",
+   "cat": "B",
+   "prices": [
+    105,
+    130
+   ],
+   "flag": "soldout",
+   "dv": "",
+   "de": "",
+   "nv": "Hoa nhí xanh nhạt, lót xanh",
+   "ne": "Pale blue florals, blue lining",
+   "img": "images/img-13.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Rosy Ruffle",
+   "cat": "B",
+   "prices": [
+    105,
+    130
+   ],
+   "flag": "soldout",
+   "dv": "",
+   "de": "",
+   "nv": "Bèo nhún hoa hồng",
+   "ne": "Rose-print ruffle",
+   "img": "images/img-14.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Creamy Ruffle",
+   "cat": "B",
+   "prices": [
+    105,
+    130
+   ],
+   "flag": "",
+   "dv": "",
+   "de": "",
+   "nv": "Bèo nhún tông kem",
+   "ne": "Cream ruffle",
+   "img": "images/img-15.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Grape Ruffle",
+   "cat": "B",
+   "prices": [
+    105,
+    130
+   ],
+   "flag": "",
+   "dv": "",
+   "de": "",
+   "nv": "Bèo nhún hoa nhí tím",
+   "ne": "Lilac floral ruffle",
+   "img": "images/img-16.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Flora Ruffle",
+   "cat": "B",
+   "prices": [
+    105,
+    130
+   ],
+   "flag": "soldout",
+   "dv": "",
+   "de": "",
+   "nv": "Bèo nhún hoa, lót hồng",
+   "ne": "Floral ruffle, pink lining",
+   "img": "images/img-17.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Strawberry Matcha",
+   "cat": "B",
+   "prices": [
+    105,
+    130
+   ],
+   "flag": "soldout",
+   "dv": "",
+   "de": "",
+   "nv": "Xanh matcha, viền hồng dâu",
+   "ne": "Matcha green, strawberry-pink trim",
+   "img": "images/img-18.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Dreamy Rabbit (pink)",
+   "cat": "S",
+   "prices": [
+    120,
+    140
+   ],
+   "flag": "soldout",
+   "dv": "",
+   "de": "",
+   "nv": "Chần bông, tông hồng",
+   "ne": "Quilted, pink tone",
+   "img": "images/img-19.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Dreamy Rabbit (white)",
+   "cat": "S",
+   "prices": [
+    120,
+    140
+   ],
+   "flag": "soldout",
+   "dv": "",
+   "de": "",
+   "nv": "Chần bông, tông trắng",
+   "ne": "Quilted, white tone",
+   "img": "images/img-20.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Rapunzel Pouch",
+   "cat": "S",
+   "prices": [
+    120,
+    140
+   ],
+   "flag": "soldout",
+   "dv": "",
+   "de": "",
+   "nv": "Hoa nhí, lót kem",
+   "ne": "Little florals, cream lining",
+   "img": "images/img-21.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Túi Nơ (Hồng dâu)",
+   "cat": "T",
+   "prices": [
+    280
+   ],
+   "flag": "best",
+   "dv": "",
+   "de": "",
+   "nv": "",
+   "ne": "",
+   "img": "images/tui-no-hong.jpg",
+   "extras": [
+    "images/tui-no-hong-2.jpg"
+   ],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Túi Nơ (Nâu)",
+   "cat": "T",
+   "prices": [
+    280
+   ],
+   "flag": "best",
+   "dv": "",
+   "de": "",
+   "nv": "",
+   "ne": "",
+   "img": "images/tui-no-nau.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Basic Tote (Laptop <16inch)",
+   "cat": "T",
+   "prices": [
+    230
+   ],
+   "flag": "",
+   "dv": "",
+   "de": "",
+   "nv": "",
+   "ne": "",
+   "img": "images/basic-tote-1.jpg",
+   "extras": [
+    "images/basic-tote-2.jpg"
+   ],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Cói Dâu (size nhỏ)",
+   "cat": "C",
+   "prices": [
+    295
+   ],
+   "flag": "",
+   "dv": "",
+   "de": "",
+   "nv": "",
+   "ne": "",
+   "img": "images/coi-dau.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  },
+  {
+   "name": "Cói Diệp (size nhỏ)",
+   "cat": "C",
+   "prices": [
+    295
+   ],
+   "flag": "",
+   "dv": "",
+   "de": "",
+   "nv": "",
+   "ne": "",
+   "img": "images/coi-diep.jpg",
+   "extras": [],
+   "cols": [],
+   "variant": null
+  }
+ ],
+ "cats": [
+  {
+   "k": "C",
+   "vi": "Túi cói hoa nhí",
+   "en": "Ditsy straw bags",
+   "lb": "Signature",
+   "dvi": "Đan tay, quai da nâu, lót bèo vải hoa",
+   "den": "Hand-woven, brown leather handles, floral ruffle lining"
+  },
+  {
+   "k": "T",
+   "vi": "Túi chần bông",
+   "en": "Quilted bags",
+   "lb": "Mains",
+   "dvi": "Mang theo cả một ngày picnic",
+   "den": "Carry a whole day of picnic"
+  },
+  {
+   "k": "B",
+   "vi": "Basic Pouch",
+   "en": "Basic Pouch",
+   "lb": "Sweet pouch",
+   "dvi": "Pouch bèo nhún, size M hoặc L",
+   "den": "Ruffle pouches, size M or L"
+  },
+  {
+   "k": "S",
+   "vi": "Special Pouch",
+   "en": "Special Pouch",
+   "lb": "",
+   "dvi": "Phiên bản đặc biệt, size M hoặc L",
+   "den": "Special editions, size M or L"
+  }
+ ]
+}
